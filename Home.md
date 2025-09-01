@@ -15,7 +15,7 @@ Welcome to the KaleidoscopeCookery wiki!
 ## 语言贡献
 我们非常欢迎喜爱本模组的玩家提供不同的语言文件，如您愿意为本模组提供其他更为丰富的语言，我们将表示无比感谢！
 您可以对照基准语言（en_us）制作相应的文本，并提交给我们。
-截至目前的kaleidoscope cookery 1.0.3版本我们已经收到了多份文本，以下是相关对照表：
+截至目前的kaleidoscope doll 1.2版本的语言相关对照表：
 | 语言      | 提供者 | 备注   |  
 |-----------|-------|--------|
 | en_us     |kaleidoscope | 基准语言     | 
