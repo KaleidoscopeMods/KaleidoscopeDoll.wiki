@@ -21,6 +21,7 @@ Welcome to the KaleidoscopeCookery wiki!
 | en_us     |kaleidoscope | 基准语言     | 
 | zh_cn     |kaleidoscope| 官方汉化     | 
 | lzh     |Bei Dou| 社区提供     | 
+|⽇语|ink091411|社区提供|
 
 ## 感谢赞助与支持
 非常感谢所有赞助、支持、喜爱森罗物语项目的玩家，这给与了我们极大的鼓励。我们将大力支持本项目的玩家形象加入进模组中，并独立成为了一个风格化的模组玩法。
